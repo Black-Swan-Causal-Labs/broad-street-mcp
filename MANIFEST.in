@@ -1,0 +1,2 @@
+include RELEASE.md CITATION.cff server.json validate_manifest.py export_snapshot.py
+recursive-include tests *.py *.json

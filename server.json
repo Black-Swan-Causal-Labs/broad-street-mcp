@@ -1,0 +1,10 @@
+{
+ "$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "name":"com.blackswancausallabs/broad-street-mcp",
+ "title":"Broad Street • Soho 1854",
+ "description":"Explore 1854 cholera deaths and compare straight-line and street-route distances to pumps.",
+ "websiteUrl":"https://soho.blackswancausallabs.com/",
+ "repository":{"url":"https://github.com/Black-Swan-Causal-Labs/broad-street-mcp","source":"github"},
+ "version":"0.1.0",
+ "packages":[{"registryType":"pypi","registryBaseUrl":"https://pypi.org","identifier":"broad-street-mcp","version":"0.1.0","transport":{"type":"stdio"}}]
+}

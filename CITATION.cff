@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the software and the original data providers in README.md."
+title: "Broad Street MCP"
+version: "0.1.0"
+authors:
+  - name: "Black Swan Causal Labs"
+url: "https://soho.blackswancausallabs.com/"
+license: GPL-3.0-or-later

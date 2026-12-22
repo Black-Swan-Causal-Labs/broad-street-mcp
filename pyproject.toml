@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name="broad-street-mcp"
+version="0.1.0"
+description="Explore Soho's 1854 cholera mortality maps, street network and pump proximity."
+readme="README.md"
+authors=[{name="Black Swan Causal Labs"}]
+requires-python=">=3.11"
+license="GPL-3.0-or-later"
+dependencies=["mcp>=1.26,<2"]
+[project.scripts]
+broad-street-mcp="broad_street_mcp.server:main"
+[project.urls]
+Homepage="https://soho.blackswancausallabs.com/"
+Repository="https://github.com/Black-Swan-Causal-Labs/broad-street-mcp"
+[tool.setuptools]
+packages=["broad_street_mcp"]
+[tool.setuptools.package-data]
+broad_street_mcp=["snapshot.json"]
