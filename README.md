@@ -35,6 +35,18 @@ Ask an agent to identify the sources, establish the unit of analysis, compare Br
 
 Paged tools use zero-based offset and limit of 1–100. Follow next_offset until null. Record IDs start at one within this snapshot. The map uses local coordinates with Broad Street at the origin. The 321 reconstructed frontages group stacked marks. Nearest straight-line and shortest network paths are calculated per frontage, weighted by deaths. Street distance includes offsets to the nearest road and Dijkstra paths along a graph split at intersections. Ties use source order. One disconnected pump at Adam and Eve Court is unreachable. Positions, connectivity, and choice of distance affect results. Broad Street has 362 straight-line and 376 network assignments, with 347 in common. Across all pumps 86 assignments change. These checks reproduce the website calculation, not independent historical validation.
 
+## How to cite
+
+If you used Broad Street MCP in research, teaching or a demonstration, cite the software version you ran. GitHub’s **Cite this repository** button provides APA and BibTeX formats.
+
+> Diaz-Decaro, J. (2026). *Broad Street MCP* (Version 0.1.0) [Computer software]. Black Swan Causal Labs. https://github.com/Black-Swan-Causal-Labs/broad-street-mcp
+
+For a reproducible methods section, report the tool name, parameters, distance definition and unit of analysis. For example,
+
+> We used Broad Street MCP v0.1.0 (`compare_pump_proximity`, `pump_id=7`) to compare straight-line and street-network proximity for 321 reconstructed frontages weighted by 578 mapped deaths. Nearest-pump assignments do not establish which water source a person used.
+
+Also cite the sources below for the data you analyzed. Credit the amended *cholera* map for spatial comparisons and *HistData* for daily counts. If showing the interactive reconstruction, link to [Soho 1854](https://soho.blackswancausallabs.com/) and label location-specific replay dates as illustrative.
+
 ## Sources and reuse
 
 * [John Snow, 1854 letter, item 84](https://epi-snow.ph.ucla.edu/Stream1_introduction_d7.html) and [1855 book](https://wellcomecollection.org/works/uqa27qrt).

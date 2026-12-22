@@ -1,8 +1,27 @@
 cff-version: 1.2.0
-message: "Cite the software and the original data providers in README.md."
+message: >-
+  Please cite the version of Broad Street MCP you used. Also cite the
+  historical records and digitized datasets relevant to your analysis.
+type: software
 title: "Broad Street MCP"
-version: "0.1.0"
 authors:
-  - name: "Black Swan Causal Labs"
-url: "https://soho.blackswancausallabs.com/"
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "0.1.0"
 license: GPL-3.0-or-later
+repository-code: "https://github.com/Black-Swan-Causal-Labs/broad-street-mcp"
+url: "https://soho.blackswancausallabs.com/"
+abstract: >-
+  Broad Street MCP is a read-only Model Context Protocol server for studying
+  the 1854 cholera outbreak in Soho, London. Eight tools expose mapped
+  deaths, water pumps, street geometry, daily mortality and provenance.
+  The server compares straight-line and street-network assignments to pumps.
+  The daily counts and map marks have no individual-level linkage.
+keywords:
+  - public health
+  - epidemiology
+  - cholera
+  - John Snow
+  - Model Context Protocol
