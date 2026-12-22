@@ -2,6 +2,8 @@
 
 <!-- mcp-name: com.blackswancausallabs/broad-street-mcp -->
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25510983.svg)](https://doi.org/10.5281/zenodo.25510983)
+
 Black Swan Causal Labs • Soho, London • 1854
 
 Can agents find, link and interpret historical public health data while preserving what the sources actually say? This read-only Python server lets an MCP client query the linked teaching data used by [Soho 1854: Mapping an Epidemic](https://soho.blackswancausallabs.com/). It works offline after installation and needs no API keys. It serves a fixed snapshot. It does not fetch arbitrary websites, simulate infection, infer individual exposures or supply a language model.
@@ -39,7 +41,7 @@ Paged tools use zero-based offset and limit of 1–100. Follow next_offset until
 
 If you used Broad Street MCP in research, teaching or a demonstration, cite the software version you ran. GitHub’s **Cite this repository** button provides APA and BibTeX formats.
 
-> Diaz-Decaro, J. (2026). *Broad Street MCP* (Version 0.1.0) [Computer software]. Black Swan Causal Labs. https://github.com/Black-Swan-Causal-Labs/broad-street-mcp
+> Diaz-Decaro, J. (2026). *Broad Street MCP* (Version v0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25510983
 
 For a reproducible methods section, report the tool name, parameters, distance definition and unit of analysis. For example,
 
